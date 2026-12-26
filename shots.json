@@ -1,0 +1,6 @@
+[
+  { "name": "1-market-day.jpg", "query": "?shot=day" },
+  { "name": "2-bamboo-dusk.jpg", "query": "?shot=dusk" },
+  { "name": "3-lantern-night.jpg", "query": "?shot=night" },
+  { "name": "4-storm-sail.jpg", "query": "?shot=storm" }
+]
